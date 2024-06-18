@@ -1,4 +1,7 @@
 1. Brain in a vat
-1. Mary and the color red
-1. Trolley
-1. Ship of Theseus
+2. Mary and the color red
+3. Trolley
+4. Ship of Theseus
+5. Buridan's ass
+6. The Sorites Paradox
+7. The Blind Men and the Elephant
