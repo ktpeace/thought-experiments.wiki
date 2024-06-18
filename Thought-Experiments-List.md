@@ -8,3 +8,4 @@
 8. The Veil of Ignorance
 9. The Experience Machine
 10. The Life You Can Save, Singer 
+- https://www.evphil.com/blog/response-to-thought-experiment-22-the-lifeboat
