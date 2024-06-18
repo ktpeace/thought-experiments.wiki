@@ -6,3 +6,4 @@
 6. The Sorites Paradox
 7. The Blind Men and the Elephant
 8. The Veil of Ignorance
+9. The Experience Machine
