@@ -1,1 +1,1 @@
-* You can use the [usePathname()](https://nextjs.org/docs/app/api-referen* ce/functions/use-pathname) hook to determine if a nav link is active. https://nextjs.org/docs/app/building-your-application/routing/layouts-and-templates#examples
+* You can use the [usePathname()](https://nextjs.org/docs/app/api-reference/functions/use-pathname) hook to determine if a nav link is active. https://nextjs.org/docs/app/building-your-application/routing/layouts-and-templates#examples
