@@ -5,7 +5,7 @@ Core
 3. _Trolley_
 4. _Ship of Theseus / Teleportation Paradox_
 5. Buridan's ass
-6. The Sorites Paradox
+6. _The Sorites Paradox_
 7. The Blind Men and the Elephant
 8. The Veil of Ignorance
 9. The Experience Machine
