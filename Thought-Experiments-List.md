@@ -12,6 +12,7 @@ Core
 10. The Life You Can Save, Singer 
 - https://www.evphil.com/blog/response-to-thought-experiment-22-the-lifeboat
 11. Schrodinger's Cat
+12. The Useless Tree - Zhuangzi 
 
 More
 
