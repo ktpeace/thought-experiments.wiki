@@ -2,7 +2,7 @@ Core
 
 1. _Brain in a vat / evil demon_
 2. _Mary and the color red_
-3. _`Trolley`_
+3. _Trolley_
 4. _Ship of Theseus / Teleportation Paradox_
 5. Buridan's ass
 6. The Sorites Paradox
