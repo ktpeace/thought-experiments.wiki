@@ -1,9 +1,9 @@
 Core
 
-[] Brain in a vat
-2. Mary and the color red
-3. Trolley
-4. Ship of Theseus / Teleportation Paradox
+1. _Brain in a vat / evil demon_
+2. _Mary and the color red_
+3. _`Trolley`_
+4. _Ship of Theseus / Teleportation Paradox_
 5. Buridan's ass
 6. The Sorites Paradox
 7. The Blind Men and the Elephant
