@@ -1,6 +1,6 @@
 Core
 
-1. Brain in a vat
+[] Brain in a vat
 2. Mary and the color red
 3. Trolley
 4. Ship of Theseus / Teleportation Paradox
