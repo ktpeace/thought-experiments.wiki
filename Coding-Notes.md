@@ -1,1 +1,2 @@
 * You can use the [usePathname()](https://nextjs.org/docs/app/api-reference/functions/use-pathname) hook to determine if a nav link is active. https://nextjs.org/docs/app/building-your-application/routing/layouts-and-templates#examples
+* Next lets you show multiple pages/routes in a single view https://nextjs.org/docs/app/building-your-application/routing#advanced-routing-patterns
